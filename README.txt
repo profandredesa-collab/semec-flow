@@ -1,0 +1,1 @@
+Editar script.js com URL e KEY do Supabase. Subir no GitHub. Ativar GitHub Pages.
